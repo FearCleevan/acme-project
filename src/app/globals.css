@@ -3,25 +3,36 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --parchment:   #FAF5EC;
+  --parchment-2: #F2EBDB;
+  --parchment-3: #E8DEC5;
+  --charcoal:    #1E2022;
+  --iron:        #2D2F31;
+  --iron-soft:   #4A4D50;
+  --brass:       #C29B47;
+  --brass-deep:  #9C7A2E;
+  --green:       #2E4A3F;
+  --green-deep:  #233830;
+  --ink-rule:    rgba(45, 47, 49, 0.18);
+
+  --serif: var(--font-serif, "Playfair Display", Georgia, serif);
+  --sans:  var(--font-sans,  "Inter", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif);
+  --mono:  var(--font-mono,  "JetBrains Mono", "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace);
+
+  --bg-dark:      #121412;
+  --bg-light:     #f5efe0;
+  --text-dark:    #1e221f;
+  --text-light:   #9d9685;
+  --border-muted: rgba(157, 150, 133, 0.2);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
+@layer base {
+  body {
+    background-color: var(--bg-dark);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.55;
+    color: var(--iron);
+    -webkit-font-smoothing: antialiased;
   }
 }
